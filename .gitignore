@@ -1,0 +1,20 @@
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# MacOS
+.DS_Store
+
+# Backend Java/Maven
+backend/target/
+backend/*.log
+
+# Frontend Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.npm/
+frontend/.eslintcache
+frontend/.env.local
+frontend/.env.*.local
